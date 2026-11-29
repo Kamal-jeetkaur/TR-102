@@ -8,13 +8,11 @@
 | **Images used** | `httpd` (Apache), `nginx` |
 | **Time spent** | About 11:53 AM to 12:30 PM, plus the Nginx exercise afterwards |
 
----
 
 ## 1. Objective
 
 Create and run a web server inside a Docker container, customise the website it serves, inspect the running container from the inside, read its logs, and then repeat the exercise with a second web server image (Nginx).
 
----
 
 ## 2. Concepts Practised
 
@@ -27,7 +25,6 @@ Create and run a web server inside a Docker container, customise the website it 
 - Viewing container logs.
 - Removing a container while keeping its image.
 
----
 
 ## 3. Task: Create the Web Server Container
 
@@ -61,7 +58,6 @@ docker run -d --name company-webserver -p 9090:80 httpd
 
 The website is now reachable at **http://localhost:9090**. Apache listens on port 80 inside the container, and Docker forwards traffic from port 9090 on the host to it.
 
----
 
 ## 4. Task: Customise the Website (12:01 PM to 12:14 PM)
 
@@ -69,7 +65,7 @@ The default Apache page was replaced with a custom page.
 
 ### Final page content
 
-![CS_1](images/CS_1.png)
+![CS_1](../images/CS_1.png)
 
 
 ### Steps
@@ -129,7 +125,7 @@ nano index.html
 
 The content was replaced with the custom page above. After saving, refreshing `http://localhost:9090` showed the new page.
 
-![CS_1](images/CS_1.2.png)
+![CS_1](../images/CS_1.2.png)
 
 ## 5. Task 7: Inspect the Running Container (completed 12:30 PM)
 
@@ -205,7 +201,6 @@ total 4
 
 The file is 327 bytes with permissions `rw-r--r--` (owner can read/write, everyone else can read), enough for Apache to serve it.
 
----
 
 ## 6. Viewing Logs
 
@@ -251,7 +246,6 @@ ubuntu:latest        651ba3fe3a83   161MB        45.3MB         U
 | `docker rmi <image>` | An image |
 | `docker stop <container>` | Nothing, only stops it |
 
----
 
 ## 8. Extra Practice: Running Nginx
 
@@ -288,9 +282,8 @@ The `PORTS` column confirms that host port **8081** forwards to container port *
 
 Opening **http://localhost:8081** displayed the default page:
 
-![CS_1](images/CS_1.3.png)
+![CS_1](../images/CS_1.3.png)
 
----
 
 ## 9. Problems Faced and Solutions
 
@@ -299,7 +292,6 @@ Opening **http://localhost:8081** displayed the default page:
 | `nano: command not found` | Minimal image has no text editor | `apt install -y nano` |
 | `ps: command not found` | `procps` package not in the image | `apt install -y procps` |
 
----
 
 ## 10. Key Learnings
 
@@ -311,7 +303,6 @@ Opening **http://localhost:8081** displayed the default page:
 - Removing a container does not remove its image.
 - Edits inside a container are temporary unless volumes or custom images are used.
 
----
 
 ## 11. Quick Command Reference
 
