@@ -1,5 +1,5 @@
-##TR-102
-Daily Diary
+##TR-102 Daily Diary
+
 | **Start date** | 30-06-2026 |
 | **End date** | 24-07-2026 |
 | **Course** | TR-102, Master Class on Cloud Computing and DevOps |
